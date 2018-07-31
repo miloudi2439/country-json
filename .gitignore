@@ -1,2 +1,4 @@
 web/*
 npm-debug.log*
+config.bat
+node_modules
